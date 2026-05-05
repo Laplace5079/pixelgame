@@ -1,0 +1,3331 @@
+{
+  "name": "tingen",
+  "tileSize": 8,
+  "width": 160,
+  "height": 140,
+  "tiles": {
+    "1": "tree_nw",
+    "2": "tree_ne",
+    "3": "tree_sw",
+    "4": "tree_se",
+    ".": "grass",
+    "#": "stone",
+    "~": "water",
+    ":": "dirt",
+    "c": "cobblestone",
+    "b": "brick",
+    "f": "iron_fence",
+    "p": "wood_plank",
+    "r": "roof_red",
+    "o": "bush",
+    "L": "lamppost_top",
+    "l": "lamppost_bot",
+    "A": "cathedral_wall",
+    "W": "cathedral_window",
+    "D": "cathedral_door",
+    "R": "roof_slate",
+    "S": "spire_top",
+    "g": "gravestone",
+    "s": "signpost",
+    "C": "chimney_top",
+    "h": "chimney_bot",
+    "k": "dock",
+    "B": "bridge",
+    "=": "rail_h",
+    ",": "garden",
+    "v": "river",
+    "%": "lighthouse_top",
+    "|": "lighthouse_bot",
+    "F": "fountain",
+    "T": "statue",
+    "O": "clock_face",
+    "E": "train_engine",
+    "X": "train_car",
+    "a": "boat",
+    "*": "flowerbed",
+    "m": "postbox",
+    "+": "rail_v",
+    "I": "iron_bridge",
+    "N": "awning",
+    "d": "sand"
+  },
+  "solid": [
+    "stone",
+    "water",
+    "brick",
+    "iron_fence",
+    "roof_red",
+    "tree_sw",
+    "tree_se",
+    "lamppost_bot",
+    "cathedral_wall",
+    "cathedral_window",
+    "roof_slate",
+    "spire_top",
+    "chimney_top",
+    "chimney_bot",
+    "river",
+    "lighthouse_top",
+    "lighthouse_bot",
+    "statue",
+    "clock_face",
+    "train_engine",
+    "train_car"
+  ],
+  "rows": [
+    "################################################################################################################################################################",
+    "#....SS......................................................................................................................................................vv#",
+    "#...1AA...12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12....12.vv#",
+    "#...3AA...34....34....34....34....34....34....3SS...34....34....34....34....34....34....34....34....34....34....34....34....34....34....34....34....34....34.vv#",
+    "#....AA........................................AA............................................................................................................vv#",
+    "#..s.AA.....................................s..AA...............................s.....s...........s.........................................................svv#",
+    "#...RRRRRRRRRRRRRR.............................AA............................................................................................................vv#",
+    "#...AppppppppppppA..ffffffffffff..cccccccccc..RRRRRRRRRR.............fffffffffff.............................................................................vv#",
+    "#...AppppppppppppA..f,,,,,,,,,,f..cccccccccc..AppppppppA..rrrrrrrrr..fo,,,,,,,of..RRRRRRRRR....................rrrrrrrrrrr..rrrrrrrrrr............RRRRRRRR...vv#",
+    "#...AppppppppppppA..f,g,,g,,g,,f..cccccccccc..AppppppppA..bpppppppb..f,rrrrrrr,f..bpppppppb..rrrrrr..rrrrrrrr..bpppppppppb..bppppppppb..rrrrrrrr..bppppppb...vv#",
+    "#...AppppppppppppA..f,,,,,,,,,,f..ccc*ccc*cc..AppppppppA..bpppppppb..f,bpppppb,f..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...ApWppWppWppWpA..f,,,,,,,,,,f..cccccccccc..ApWppWpppA..bpppppppb..f,bpppppb,f..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...AppppppppppppA..f,g,,,,,g,,f..cccccTcccc..AppppppppA..bpbbbbbbb..f,bpppppb,f..bpbbbbbbb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...AppppppppppppA..f,,,,,,,,,,f..cccccccccc..AppppppppA..bpppppppb..f,bpppppb,f..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...AppppppppppppA..f,,,,,,,,,,f..ccc*ccc*cc..AppppppppA..bpppppppb..f,bpppppb,f..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...AppppppppppppA..f,g,,g,,g,,f..cccccccccc..AppppppppA..bpppppppb..f,bbbpbbb,f..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...AppppppppppppA..f,,,,,,,,,,f..cccccccccc..AppppppppA..bpppppppb..fo,,,,,,,of..bpppppppb..bppppb..bppppppb..bpppppppppb..bppppppppb..bppppppb..bppppppb...vv#",
+    "#...ALAAAAADALAAAA..fLffff,ffLff..cccLcccccc.LAAAAADALAA..bbbLpbbbb..Lffff,ffLff..bbbLpbbbb..Lbbpbb..LbbbNbbbL.bbbbbpLbbbb..bLbbbpbbbL..bbbbNLbb..bbbLpbbb...vv#",
+    "#.m..l.......l.......l.......ls......l.......l.......l.......l.......ls......l.......l.......l.......l.......ls......l.......l.......l.......l.......ls......vv#",
+    "#ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccBB#",
+    "#ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccvv#",
+    "#....L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......L.......vv#",
+    "#....l.......l.......lffffffffff.....l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......l.......vv#",
+    "#.....................f,,,,,,,,f........12..................12..................12..................12..................12..................12...............vv#",
+    "#.....................f,,,,*,,,f........34..................34..................34..................34..................34..................34...............vv#",
+    "#.....................f,,1212,,f.............................................................................................................................vv#",
+    "#.....................f,*3434*,f.............................................................................................................................vv#",
+    "#.....................f,,,,*,,,f.............................................................................................................................vv#",
+    "#.....................f,,,,,,,,f.............................................................................................................................vv#",
+    "#.....................fffff,ffff.............................................................................................................................vv#",
+    "#............................................................................................................................................................vv#",
+    "#oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooovv#",
+    "#............................................................................................................................................................vv#",
+    "#....................s...................................................s...............................s...................................................vv#",
+    "#..ffffffffffff..ffffffffffff..ffffffffffff..ffffffffffff..ffffffffffff...ffffffffffffffffffffffffffff..ffffffffffff..ffffffffffff..ffffffffffffff...........vv#",
+    "#..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of...f,,,,,,,,,,,,,,,,,,,,,,,,,,f..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,,,of...........vv#",
+    "#..f,rrrrrrrr,f..f,rrrrrrrr,f..f,rrrrrrrr,f..f,rrrrrrrr,f..f,rrrrrrrr,f...f,,,,,,,,,,,,,*,,,,,,,,,,,,f..f,rrrrrrrr,f..f,rrrrrrrr,f..f,rrrrrrrrrr,f...........vv#",
+    "#..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f...f,,12,,,,,,,,,,,,,,,,,,12,,f..f,bppppppb,f..f,bppppppb,f..f,bppppppppb,f...........vv#",
+    "#..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f...f,,34,,,*,,,,,,,,,,,*,,34,,f..f,bppppppb,f..f,bppppppb,f..f,bppppppppb,f...........vv#",
+    "#..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f...f,,,,,,,,,,,,,,,,,,,,,,,,,,f..f,bppppppb,f..f,bppppppb,f..f,bppppppppb,f...........vv#",
+    "#..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f..f,bppppppb,f...f,,,,,,,,,,,,,,,,,,,,,,,,,,f..f,bppppppb,f..f,bppppppb,f..f,bppppppppb,f...........vv#",
+    "#..f,bbbbpbbb,f..f,bbbbpbbb,f..f,bbbbpbbb,f..f,bbbbpbbb,f..f,bbbbpbbb,f...f,,,,,,,,,,,,,,,,,,,,,,,,,,f..f,bbbbpbbb,f..f,bbbbpbbb,f..f,bbbbbpbbbb,f...........vv#",
+    "#..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,of...f,,,,,,,,,,,,,T,,,,,,,,,,,,f..fo,,,,,,,,of..fo,,,,,,,,of..fo,,,,,,,,,,of...........vv#",
+    "#..ffffff,fffff..ffffff,fffff..ffffff,fffff..ffffff,fffff..ffffff,fffff...f,*,,,,,,,,,,,F,,,,,,,,,,*,f..ffffff,fffff..ffffff,fffff..fffffff,ffffff...........vv#",
+    "#.........................................................................f,,,,,,,,,,,,,,,,,,,,,,,,,,f.......................................................vv#",
+    "#.........................................................................f,,,,,,,,,,,,,,,,,,,,,,,,,,f.......................................................vv#",
+    "#..ffffffffffffff..ffffffffffffff..ffffffffffffff..ffffffffffffff.........f,,,,,,,,,,,,,,,,,,,,,,,,,,f..ffffffffffffff..ffffffffffffff..ffffffffffffff.......vv#",
+    "#..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of.........f,,12,,,,,,,,,,,,,,,,,,12,,f..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of.......vv#",
+    "#..f,rrrrrrrrrr,f..f,rrrrrrrrrr,f..f,rrrrrrrrrr,f..f,rrrrrrrrrr,f.........f,,34,,,*,,,,,,,,,,,*,,34,,f..f,rrrrrrrrrr,f..f,rrrrrrrrrr,f..f,rrrrrrrrrr,f.......vv#",
+    "#..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.........f,,,,,,,,,,,,,*,,,,,,,,,,,,f..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.......vv#",
+    "#..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.........f,,,,,,,,,,,,,,,,,,,,,,,,,,f..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.......vv#",
+    "#..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.........ffffffffffffff,fffffffffffff..f,bppppppppb,f..f,bppppppppb,f..f,bppppppppb,f.......vv#",
+    "#..f,bbbbbpbbbb,f..f,bbbbbpbbbb,f..f,bbbbbpbbbb,f..f,bbbbbpbbbb,f.......................................f,bbbbbpbbbb,f..f,bbbbbpbbbb,f..f,bbbbbpbbbb,f.......vv#",
+    "#..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of.........RRRRRRRRRRRRRR..RRRRRRRRRRRR..fo,,,,,,,,,,of..fo,,,,,,,,,,of..fo,,,,,,,,,,of.......vv#",
+    "#..fffffff,ffffff..fffffff,ffffff..fffffff,ffffff.Lfffffff,ffffff...L.....bppLppppppppLb..bppppLpppppb..fffffff,ffffff..fffffff,ffffff..fffffff,ffffff.......vv#",
+    "#..m.l...OO...l.....s..l........l........l........F........l........l.s...bpplpppppppplb..bpppplpppppb..l...F....lOO....s.l........l........l........l......mvv#",
+    "#ccccccccbbcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbbcccccccccccccccccccccccccccccccccccccccccBB#",
+    "#ccccccccbbcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccbbcccccccccccccccccccccccccccccccccccccccccvv#",
+    "#........bb.......L........L........L........L........L........L........L.bppppppLpppppb..LppppppppLpb......L.....bb.L........L........L........L........L...vv#",
+    "#........bb.......l........l........l........l........l........l........l.bpppppplpppppb..lpppppppplpb......l.....bb.l........l........l........l........l...vv#",
+    "#..RRRRRRRRRRRRRR..RRRRRRRRRRRR..RRRRRRRRRRR..rrrrrrrrrr....rrrrrrrr.rrrrrrrrbrrrrrrrrbrrrrrrrrbrrrrrrrr..RRRRRRRRRRRRRRRRRR..RRRRRRRRRRRR..RRRRRRRRRRRR.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....bppppppb.bppppppb.bppppppb.bppppppb.bppppppb..bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....bppppppb.bppppppb.bppppppb.bppppppb.bppppppb..bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....bppppppb.bppppppb.bppppppb.bppppppb.bppppppb..bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....bppppppb.bppppppb.bppppppb.bppppppb.bppppppb..bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....bbbbpbbb.bbbbpbbb.bbbbpbbb.bbbbpbbb.bbbbpbbb..bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb........N........N........N........N........N.....bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb..................................................bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppb..bpppppppppb..bppppppppb....rrrrrrrr..rrrrrrrr..rrrrrrrr..rrrrrrrr........bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#..bbbbbbbpbbbbbb..bbbbbbpbbbbb..bbbbbpbbbbb..bbbbbpbbbb....bppppppb..bppppppb..bppppppb..bppppppb........bppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#.............................................s.............bppppppb..bppppppb..bppppppb..bppppppb.......sbppppppppppppppppb..bppppppppppb..bppppppppppb.....vv#",
+    "#.........F.................................................bppppppb..bppppppb..bppppppb..bppppppb........bbbbbbbbbpbbbbbbbb..bbbbbbpbbbbb..bbbbbbpbbbbb.....vv#",
+    "#..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRR..rrrrrrrrrr.bppppppb..bppppppb..bppppppb..bppppppb...........................................................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb.bbbbpbbb..bbbbpbbb..bbbbpbbb..bbbbpbbb...........................................................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb...............................................rrrrrrrrrr..rrrrrrrrrr..rrrrrrrrrr..rrrrrrrrrr.....vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb...............................................bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb.rrrrrrrr..rrrrrrrr..rrrrrrrr..rrrrrrrr........bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb.bppppppb..bppppppb..bppppppb..bppppppb........bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb.bppppppb..bppppppb..bppppppb..bppppppb........bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppb..bppppppppb.bppppppb..bppppppb..bppppppb..bppppppb........bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbpbbbbb..bbbbbpbbbb.bppppppb..bppppppb..bppppppb..bppppppb........bppppppppb..bppppppppb..bppppppppb..bppppppppb.....vv#",
+    "#...........................................................bbbbpbbb..bbbbpbbb..bbbbpbbb..bbbbpbbb........bbbbbpbbbb..bbbbbpbbbb..bbbbbpbbbb..bbbbbpbbbb.....vv#",
+    "#............................................................................................................................................................vv#",
+    "#..rrrrrrrrrrrrrr..rrrrrrrrrrrrrr..RRRRRRRRRRR...............................................................................................................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............rrrrrrrrrrrrr..rrrrrrrrrr..cccccccccccccc.....RRRRRRRR..rrrrrrrrr..ffffffffffff..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..ccsccccccccccc.....AppppppA..bpppppppb..f,,,,,,,,,,f..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..cccccccccccccc.....AppppppA..bpppppppb..f,,,,,*,,,,f..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..cccccccccccccc.....ApWppWpA..bpppppppb..f,,12,,12,,f..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..cccccccFcccccc.....AppppppA..bpppppppb..f,*12,F12*,f..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..cccccccccccccc.....AppppppA..bpppppppb..f,,34,,34,,f..................vv#",
+    "#..bppppppppppppb..bppppppppppppb..bpppppppppb..............bpppppppppppb..bppppppppb..cccccccccccccc.....AppppppA..bpppppppb..f,,,,,*,,,,f..................vv#",
+    "#..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbpbbbbb..............bpppppppppppb..bppppppppb..cc*cccccccc*cc.....AppppppA..bpppppppb..f,,,,,,,,,,f..................vv#",
+    "#...........................................................bbbbbbpbbbbbb..bbbbbpbbbb..cccccccccccccc.....AAAADAAA..bbbbNbbbb..ffffff,fffff..................vv#",
+    "#....L........L........L........L........L........L........L........L........L........L........L........L........L........L........L........L........L.......vv#",
+    "#....l........l........l........l........l........l........l........l........l........l........l........l........l........l........l........l........l.......vv#",
+    "#ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccBB#",
+    "#ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccvv#",
+    "#............................................................................................................................................................vv#",
+    "#...............................................................................cc...........................................................................vv#",
+    "#.......rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr........cc..rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppbrrrr....cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppbpppb....cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppbpppb....cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbbpppb....cc..bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb....vv#",
+    "#...........L..........L..........L..........L..........L..........L..bbbpbb....cc....L..........L..........L..........L..........L..........L..........L....vv#",
+    "#...........l..........l..........l..........l.........sl..........l....s.....s.cc....l..........l..........l......s...l..........l..........l..........l....vv#",
+    "#..ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccvv#",
+    "#..ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccvv#",
+    "#...............................................................................cc...........................................................................vv#",
+    "#.......rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr..rrrrrrrrr........cc..rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr...rrrrrrrrr....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb........cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb........cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb..bpppppppb........cc..bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb...bpppppppb....vv#",
+    "#.......bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbb..bbbbpbbbb........cc..bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb...bbbbpbbbb....vv#",
+    "#...............................................................................cc...........................................................................II#",
+    "#...........L..........L.......C..C..C.......C..C..C....L..C..C..C.L..................L..........L..........LC..C..C...L...C..C..CL..........L..........L....vv#",
+    "#...........l..........l.s.....h..h..h.......h..h..h....l..h..h..h.l.................sl..........l..........lh..h..h...l...h..h..hl..........l..........l....vv#",
+    "#..RRRRRRRRRRRRRRRRRRRRRR...RRRRRRRRRRRR..RRRRRRRRRRRR..RRRRRRRRRRRR..rrrrrrrrrr..rrrrrrrrrr..RRRRRRRRRR..RRRRRRRRRRRR..RRRRRRRRRRRR..rrrrrrrrrr..rrrrrrrr...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bppppppppppppppppppppb...bppppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppppb..bppppppppb..bppppppppppb..bppppppppppb..bppppppppb..bppppppb...vv#",
+    "#..bbbbbbbbbbbpbbbbbbbbbb...bbbbbbpbbbbb..bbbbbbpbbbbb..bbbbbbpbbbbb..bbbbbpbbbb..bbbbbpbbbb..bbbbbpbbbb..bbbbbbpbbbbb..bbbbbbpbbbbb..bbbbbpbbbb..bbbbpbbb...vv#",
+    "#....EXXXX...................................................................................................................................................vv#",
+    "#..======================....................................................................................................................................vv#",
+    "#............................................................................................................................................................vv#",
+    "#............................................................................................................................................................vv#",
+    "#vvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvIIvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvvvvvv#",
+    "#vvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvIIvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvv%vvv#",
+    "#vvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvIIvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvBBvvvvvvvvvvvvvvvvvvvvvvv|vvv#",
+    "#vvvvvvvvvkvvvvvvvvvBBvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvIIvvvvvvvvvvvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvBBvvvvvvvvvvvvvkvvvvvvvvv|vvv#",
+    "#vvvvvvvvvkvvvvvvvvvBBvvvvvvvvkvvvvavvvvvvvvvvvvvvkvvvvavvvvvvvvvvvvvvkvvvvvvvvvIIvvvvvvvvvvvvvvvvvvkvvvvavvvvvvvvvvvvvvkvvvvavvvvBBvvvvvvvvvvvvvkvvavvvvvv|vvv#",
+    "#vvvvvvvvvkvvvvvvvvvBBvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvIIvvvvvvvvvvvvvvvvvvkvvvvvvvvvvvvvvvvvvvkvvvvvvvvvBBvvvvvvvvvvvvvkvvvvvvvvv|vvv#",
+    "#dddddddddkdddddddddddddddddddkdddddddddddddddddddkdddddddddddddddddddkdddddddddddddddddddddddddddddkdddddddddddddddddddkddddddddddddddddddddddddkddddddddd|ddd#",
+    "#cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc#",
+    "#..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..cccccccccccRRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRRRR..RRRRRRRRRRRR.....#",
+    "#..bppppppppppppb..bppppppppppppb..bppppppppppppb..bppppppppppppb..cccccccccccbppppppppppppb..bppppppppppppb..bppppppppppppb..bppppppppppppb..bppppppppppb.....#",
+    "#..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..cccccccccccbbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbbpbbbbbb..bbbbbbpbbbbb.....#"
+  ],
+  "spawn": {
+    "tx": 11,
+    "ty": 22
+  },
+  "decorations": [
+    {
+      "sprite": "priest",
+      "tx": 11,
+      "ty": 19
+    },
+    {
+      "sprite": "priest",
+      "tx": 27,
+      "ty": 19
+    },
+    {
+      "sprite": "priest",
+      "tx": 51,
+      "ty": 19
+    },
+    {
+      "sprite": "diviner",
+      "tx": 62,
+      "ty": 19
+    },
+    {
+      "sprite": "diviner",
+      "tx": 65,
+      "ty": 22
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 73,
+      "ty": 19
+    },
+    {
+      "sprite": "lady",
+      "tx": 75,
+      "ty": 19
+    },
+    {
+      "sprite": "nighthawk",
+      "tx": 86,
+      "ty": 19
+    },
+    {
+      "sprite": "dunn",
+      "tx": 88,
+      "ty": 19
+    },
+    {
+      "sprite": "klein",
+      "tx": 96,
+      "ty": 19
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 105,
+      "ty": 19
+    },
+    {
+      "sprite": "lady",
+      "tx": 107,
+      "ty": 19
+    },
+    {
+      "sprite": "urchin",
+      "tx": 115,
+      "ty": 19
+    },
+    {
+      "sprite": "lady",
+      "tx": 129,
+      "ty": 19
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 140,
+      "ty": 19
+    },
+    {
+      "sprite": "bobby",
+      "tx": 150,
+      "ty": 19
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 27,
+      "ty": 26
+    },
+    {
+      "sprite": "lady",
+      "tx": 29,
+      "ty": 26
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 9,
+      "ty": 45
+    },
+    {
+      "sprite": "merchant",
+      "tx": 23,
+      "ty": 45
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 37,
+      "ty": 45
+    },
+    {
+      "sprite": "merchant",
+      "tx": 51,
+      "ty": 45
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 65,
+      "ty": 45
+    },
+    {
+      "sprite": "lady",
+      "tx": 88,
+      "ty": 45
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 90,
+      "ty": 45
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 110,
+      "ty": 45
+    },
+    {
+      "sprite": "merchant",
+      "tx": 124,
+      "ty": 45
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 139,
+      "ty": 45
+    },
+    {
+      "sprite": "lady",
+      "tx": 80,
+      "ty": 50
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 96,
+      "ty": 50
+    },
+    {
+      "sprite": "urchin",
+      "tx": 87,
+      "ty": 60
+    },
+    {
+      "sprite": "merchant",
+      "tx": 96,
+      "ty": 60
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 9,
+      "ty": 55
+    },
+    {
+      "sprite": "merchant",
+      "tx": 25,
+      "ty": 55
+    },
+    {
+      "sprite": "lady",
+      "tx": 41,
+      "ty": 55
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 57,
+      "ty": 55
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 110,
+      "ty": 55
+    },
+    {
+      "sprite": "merchant",
+      "tx": 126,
+      "ty": 55
+    },
+    {
+      "sprite": "rich_lady",
+      "tx": 142,
+      "ty": 55
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 10,
+      "ty": 71
+    },
+    {
+      "sprite": "bobby",
+      "tx": 25,
+      "ty": 71
+    },
+    {
+      "sprite": "merchant",
+      "tx": 38,
+      "ty": 71
+    },
+    {
+      "sprite": "lady",
+      "tx": 51,
+      "ty": 71
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 9,
+      "ty": 81
+    },
+    {
+      "sprite": "lady",
+      "tx": 11,
+      "ty": 81
+    },
+    {
+      "sprite": "scholar",
+      "tx": 25,
+      "ty": 81
+    },
+    {
+      "sprite": "scholar",
+      "tx": 41,
+      "ty": 81
+    },
+    {
+      "sprite": "lady",
+      "tx": 54,
+      "ty": 81
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 10,
+      "ty": 92
+    },
+    {
+      "sprite": "lady",
+      "tx": 26,
+      "ty": 92
+    },
+    {
+      "sprite": "bobby",
+      "tx": 40,
+      "ty": 92
+    },
+    {
+      "sprite": "worker",
+      "tx": 65,
+      "ty": 67
+    },
+    {
+      "sprite": "lady",
+      "tx": 75,
+      "ty": 67
+    },
+    {
+      "sprite": "urchin",
+      "tx": 85,
+      "ty": 67
+    },
+    {
+      "sprite": "worker",
+      "tx": 95,
+      "ty": 67
+    },
+    {
+      "sprite": "worker",
+      "tx": 65,
+      "ty": 75
+    },
+    {
+      "sprite": "worker",
+      "tx": 85,
+      "ty": 75
+    },
+    {
+      "sprite": "urchin",
+      "tx": 65,
+      "ty": 83
+    },
+    {
+      "sprite": "lady",
+      "tx": 80,
+      "ty": 83
+    },
+    {
+      "sprite": "worker",
+      "tx": 93,
+      "ty": 83
+    },
+    {
+      "sprite": "urchin",
+      "tx": 90,
+      "ty": 92
+    },
+    {
+      "sprite": "lady",
+      "tx": 95,
+      "ty": 92
+    },
+    {
+      "sprite": "scholar",
+      "tx": 115,
+      "ty": 72
+    },
+    {
+      "sprite": "scholar",
+      "tx": 132,
+      "ty": 72
+    },
+    {
+      "sprite": "scholar",
+      "tx": 146,
+      "ty": 72
+    },
+    {
+      "sprite": "student",
+      "tx": 110,
+      "ty": 82
+    },
+    {
+      "sprite": "student",
+      "tx": 122,
+      "ty": 82
+    },
+    {
+      "sprite": "student",
+      "tx": 135,
+      "ty": 82
+    },
+    {
+      "sprite": "student",
+      "tx": 147,
+      "ty": 82
+    },
+    {
+      "sprite": "priest",
+      "tx": 110,
+      "ty": 93
+    },
+    {
+      "sprite": "student",
+      "tx": 120,
+      "ty": 93
+    },
+    {
+      "sprite": "student",
+      "tx": 122,
+      "ty": 93
+    },
+    {
+      "sprite": "scholar",
+      "tx": 132,
+      "ty": 93
+    },
+    {
+      "sprite": "benson",
+      "tx": 73,
+      "ty": 105
+    },
+    {
+      "sprite": "melissa",
+      "tx": 74,
+      "ty": 105
+    },
+    {
+      "sprite": "urchin",
+      "tx": 20,
+      "ty": 105
+    },
+    {
+      "sprite": "thief",
+      "tx": 32,
+      "ty": 105
+    },
+    {
+      "sprite": "worker",
+      "tx": 45,
+      "ty": 105
+    },
+    {
+      "sprite": "urchin",
+      "tx": 58,
+      "ty": 105
+    },
+    {
+      "sprite": "thief",
+      "tx": 90,
+      "ty": 105
+    },
+    {
+      "sprite": "urchin",
+      "tx": 102,
+      "ty": 105
+    },
+    {
+      "sprite": "worker",
+      "tx": 115,
+      "ty": 105
+    },
+    {
+      "sprite": "thief",
+      "tx": 128,
+      "ty": 105
+    },
+    {
+      "sprite": "urchin",
+      "tx": 140,
+      "ty": 105
+    },
+    {
+      "sprite": "worker",
+      "tx": 20,
+      "ty": 115
+    },
+    {
+      "sprite": "worker",
+      "tx": 50,
+      "ty": 115
+    },
+    {
+      "sprite": "thief",
+      "tx": 90,
+      "ty": 115
+    },
+    {
+      "sprite": "worker",
+      "tx": 120,
+      "ty": 115
+    },
+    {
+      "sprite": "urchin",
+      "tx": 140,
+      "ty": 115
+    },
+    {
+      "sprite": "worker",
+      "tx": 14,
+      "ty": 124
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 8,
+      "ty": 124
+    },
+    {
+      "sprite": "lady",
+      "tx": 11,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 34,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 48,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 62,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 76,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 88,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 99,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 112,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 126,
+      "ty": 124
+    },
+    {
+      "sprite": "worker",
+      "tx": 140,
+      "ty": 124
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 12,
+      "ty": 136
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 32,
+      "ty": 136
+    },
+    {
+      "sprite": "worker",
+      "tx": 52,
+      "ty": 136
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 72,
+      "ty": 136
+    },
+    {
+      "sprite": "worker",
+      "tx": 74,
+      "ty": 136
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 102,
+      "ty": 136
+    },
+    {
+      "sprite": "worker",
+      "tx": 122,
+      "ty": 136
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 145,
+      "ty": 136
+    },
+    {
+      "sprite": "keeper",
+      "tx": 154,
+      "ty": 136
+    },
+    {
+      "sprite": "worker",
+      "tx": 10,
+      "ty": 138
+    },
+    {
+      "sprite": "worker",
+      "tx": 25,
+      "ty": 138
+    },
+    {
+      "sprite": "fisherman",
+      "tx": 80,
+      "ty": 138
+    },
+    {
+      "sprite": "worker",
+      "tx": 115,
+      "ty": 138
+    }
+  ],
+  "events": [
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【圣赛琳娜大教堂 · 红月亮街】黑夜女神教会的廷根市总部。教堂里供奉着圣赛琳娜的骨灰，钟楼的影子很长，但钟声很温柔。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 12,
+      "trigger": "step",
+      "text": "【教堂墓园】墓碑大多刻着信奉黑夜女神的字句。月亮升起时，这里的草会反着光。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 39,
+      "ty": 12,
+      "trigger": "step",
+      "text": "【黑夜女神塑像广场】夜里有人在雕像脚下点亮蜡烛，烛火被风吹得歪斜，却很少熄灭。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【河与海教堂】风暴之主教会在廷根市的据点之一。门楣上是船锚与浪花的浮雕。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 62,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【豪尔斯街13号 · 占卜俱乐部】二楼的牌局每周举行——你可以在那里听到全廷根最离奇的传闻。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 74,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【铁十字街 · 韦尔奇宅邸】带花园的独栋出租房。客厅有大理石茶几和皮制沙发。一切的开端就在这里。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 86,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【佐特兰街36号 · 黑荆棘安保公司】对外是私人安保，对内是阿霍瓦郡警察厅特殊行动部第七小组——值夜者。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【戴利大街 · 克莱因公寓】廉价单间，暖气总坏。门牌号每隔几个月就会被房东重新刷一次。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 105,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【阿霍瓦郡咖啡馆】玻璃后面飘着香气。常有大学生和占卜家在此对坐良久。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 116,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【廷根私立学院】资产阶级子弟的小型走读学校。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 129,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【北区医院】教士作辅助护理。深夜里值班的护士能看到月光从窗子里淌进走廊。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【北区茶馆】上午是绅士的、下午是女士的、晚上谁来都行。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 150,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【北门望楼】出门往北是廷根森林，再走两天可到莫纳什村。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 2,
+      "ty": 18,
+      "trigger": "step",
+      "text": "【街牌】红月亮街——北区主干道，南北两侧分布着廷根最重要的教堂、俱乐部和私邸。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 27,
+      "ty": 25,
+      "trigger": "step",
+      "text": "【北区小公园】铁栏杆漆得很新，孩子在喷泉边追皮球。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 9,
+      "ty": 38,
+      "trigger": "step",
+      "text": "【金梧桐 · 市长官邸】一年之中只对几位贵客开放后园。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 23,
+      "ty": 38,
+      "trigger": "step",
+      "text": "【金梧桐 · 老廷根家族宅】祖宅。门口的石狮子比屋子还古老。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 37,
+      "ty": 38,
+      "trigger": "step",
+      "text": "【金梧桐 · 银行家宅邸】玻璃窗后能看到镀金的吊灯。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 38,
+      "trigger": "step",
+      "text": "【金梧桐 · 工业巨头宅】门前马车进进出出，常有报社记者守候。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 38,
+      "trigger": "step",
+      "text": "【金梧桐 · 外国领事馆】门口飘着费内波特的国旗。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 88,
+      "ty": 42,
+      "trigger": "step",
+      "text": "【廷根中央公园】一片绿洲。喷泉的水声盖过了城市的轰鸣。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 82,
+      "ty": 60,
+      "trigger": "step",
+      "text": "【廷根艺术博物馆】常设展览：第二纪元工艺品、维奥莱塔学派油画。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 60,
+      "trigger": "step",
+      "text": "【廷根大酒店】新落成的金梧桐大酒店，门厅的水晶吊灯有三层。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 120,
+      "ty": 42,
+      "trigger": "step",
+      "text": "【金梧桐 · 参议员私宅】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 42,
+      "trigger": "step",
+      "text": "【金梧桐 · 贵族庄园】门后是廷根最大的玫瑰园。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 55,
+      "trigger": "step",
+      "text": "【街牌】金梧桐大道——廷根最体面的街区，也最容易让钱包变薄。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 50,
+      "ty": 55,
+      "trigger": "step",
+      "text": "【喷泉广场】周末有弦乐四重奏。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 108,
+      "ty": 55,
+      "trigger": "step",
+      "text": "【公园南门喷泉】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 70,
+      "trigger": "step",
+      "text": "【廷根市政厅】大钟楼每隔半小时敲一次。市长办公室在三楼东南角。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 70,
+      "trigger": "step",
+      "text": "【廷根警察局】普通刑事案件归这里。\"特殊\"事件会被悄悄移送给佐特兰街的同行。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 38,
+      "ty": 70,
+      "trigger": "step",
+      "text": "【廷根银行】铁门后面，是阿霍瓦郡商人和教授们的存款。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 70,
+      "trigger": "step",
+      "text": "【廷根中央邮局】大堂里同时挂着六个国家的时钟。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【廷根剧院】今晚上演《星辰下的歌剧院之鬼》。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 26,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【廷根治安法庭】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 41,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【廷根公共图书馆】二楼的密室收藏一些不外借的\"研究材料\"。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 54,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【廷根海关分支】负责由内河来的报关。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 91,
+      "trigger": "step",
+      "text": "【廷根早报社】\"今日头条：东区夜市发生离奇盗窃，主犯仍未归案。\"",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 26,
+      "ty": 91,
+      "trigger": "step",
+      "text": "【廷根综合医院】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 40,
+      "ty": 91,
+      "trigger": "step",
+      "text": "【廷根消防局】红色的消防马车在门口列队。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 64,
+      "ty": 65,
+      "trigger": "step",
+      "text": "【东区商业街】小店铺密集，做的都是工人和小职员的生意。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 82,
+      "ty": 70,
+      "trigger": "step",
+      "text": "【东区出租公寓】房间狭小但便宜。门口的猫永远是同一只。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 66,
+      "ty": 88,
+      "trigger": "step",
+      "text": "【东区公立学校】学费由市政补贴。下午三点能听见整齐的诵读声。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 80,
+      "ty": 88,
+      "trigger": "step",
+      "text": "【东区诊所】廉价的诊治和稍微便宜一点点的药。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 94,
+      "ty": 88,
+      "trigger": "step",
+      "text": "【东区集市广场】鱼贩、面包贩、报童围着喷泉转圈。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 115,
+      "ty": 72,
+      "trigger": "step",
+      "text": "【廷根大学 · 主楼】大学之城的两所名校之一。东侧大门正对霍伊河。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 132,
+      "ty": 72,
+      "trigger": "step",
+      "text": "【廷根大学图书馆】半数书架属于神学院。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 146,
+      "ty": 72,
+      "trigger": "step",
+      "text": "【霍伊大学 · 东楼】历史系最老的教学楼。克莱因和韦尔奇都从这里毕业。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【大学生宿舍 A 栋】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 122,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【大学生宿舍 B 栋】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 135,
+      "ty": 80,
+      "trigger": "step",
+      "text": "【大学生宿舍 C 栋】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 92,
+      "trigger": "step",
+      "text": "【大学礼拜堂】黑夜女神教会下属。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 120,
+      "ty": 92,
+      "trigger": "step",
+      "text": "【学生酒馆】\"霍伊河\"——学生集体反对涨价的胜利之地。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 132,
+      "ty": 92,
+      "trigger": "step",
+      "text": "【大学植物园】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 81,
+      "ty": 105,
+      "trigger": "step",
+      "text": "【下街十字路口】居民自创了\"中街\"这个名词，用来和两百米外真正的贫民聚居地划清界限。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 73,
+      "ty": 105,
+      "trigger": "step",
+      "text": "【莫雷蒂家旧址】克莱因从这里搬走时，留给本森的是一双母亲缝过的旧手套。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【上街面包房】凌晨四点就开始烤面包，廉价的麦香盖住了这里其他的味道。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 31,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【下街裁缝铺】给工人修补的多，做新衣服的少。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 42,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【廉价旅馆 \"塔索克之歌\"】房间按钟点收钱。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 53,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【二手书店】克莱因在这里淘到过一本《诡秘之主：占卜家手册》——后来证实是仿制品。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 64,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【下街小酒馆 \"黑乌鸦\"】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【右街当铺】店主声称什么都收。门口贴着一张：\"不要带活物来。\"",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 102,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【右街杂货铺】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 126,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【右街赌坊】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 102,
+      "trigger": "step",
+      "text": "【右街黑市入口】没有招牌，只有一个圆圈里画了一只眼睛。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 112,
+      "trigger": "step",
+      "text": "【下街仓库 A】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 50,
+      "ty": 112,
+      "trigger": "step",
+      "text": "【下街棺材铺】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 112,
+      "trigger": "step",
+      "text": "【下街铁匠铺】本森工作的地方就在这条街上。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 120,
+      "ty": 112,
+      "trigger": "step",
+      "text": "【下街仓库 B】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 13,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根中央火车站】每天三班开往贝克兰德，两班去间海郡。煤烟味比海风味更先到。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 34,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根纺织厂】机器昼夜不停。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 48,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根钢铁厂】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 62,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根化学品厂】这一带的雾里有时带着一股奇怪的甜味。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 75,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【纺织厂工人住宿】六个人一间。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 88,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根工会大楼】定期组织工人请愿。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 112,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根制糖厂】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 126,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【廷根机械厂】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 122,
+      "trigger": "step",
+      "text": "【东南工人住宿】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 132,
+      "trigger": "step",
+      "text": "【塔索克河 · 西石桥】塔索克河源自西北明尔明斯克山脉，廷根只是它漫长旅途中的一站。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 80,
+      "ty": 132,
+      "trigger": "step",
+      "text": "【塔索克河 · 中央铁桥】最重要的过河通道。运货马车整日络绎不绝。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 130,
+      "ty": 132,
+      "trigger": "step",
+      "text": "【塔索克河 · 东石桥】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 72,
+      "ty": 137,
+      "trigger": "step",
+      "text": "【廷根鱼市场】凌晨开市，渔妇们的吆喝声传出几条街。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 138,
+      "trigger": "step",
+      "text": "【廷根海关大楼】铅封的木箱被推上岸。有些箱子，没人愿意开。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 50,
+      "ty": 138,
+      "trigger": "step",
+      "text": "【码头仓库 #4】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 100,
+      "ty": 138,
+      "trigger": "step",
+      "text": "【码头仓库 #7】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 130,
+      "ty": 138,
+      "trigger": "step",
+      "text": "【码头仓库 #10】",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 155,
+      "ty": 134,
+      "trigger": "step",
+      "text": "【廷根灯塔】塔顶的火光据说在十英里外都能看到。守塔人总是同一位老海员。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 156,
+      "ty": 56,
+      "trigger": "step",
+      "text": "【霍伊河】发源于北面的约克山，流过东区郊外的大学区，最终汇入塔索克河。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 156,
+      "ty": 95,
+      "trigger": "step",
+      "text": "【霍伊河 · 大学桥】晚自习结束，学生从这座桥上排成一行回宿舍。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 156,
+      "ty": 114,
+      "trigger": "step",
+      "text": "【霍伊河 · 工业铁桥】两河相会的方向就在不远的南方。",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "昏暗的烛光下，神父对你抬了抬下巴。\"你愿意为黑夜女神祈祷吗？\"",
+      "once": false,
+      "speaker": "黑夜神父",
+      "reward": {
+        "san": 8
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 27,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"墓园的钥匙不外借。但你可以站在外面祷告。\"",
+      "once": false,
+      "speaker": "看守神父",
+      "reward": {
+        "san": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"风暴之主的庇护与你同在。出海前来一炷香。\"",
+      "once": false,
+      "speaker": "河海神父",
+      "reward": {
+        "mp": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 62,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"占卜俱乐部今天有空位。一次三金镑。\"",
+      "once": false,
+      "speaker": "占卜师",
+      "reward": {
+        "mp": 15
+      },
+      "cost": {
+        "pence": 60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 22,
+      "trigger": "interact",
+      "text": "\"我是阿尔杰。塔罗牌？或者我可以替你看星图。\"",
+      "once": false,
+      "speaker": "阿尔杰",
+      "reward": {
+        "mp": 8
+      },
+      "cost": {
+        "pence": 36
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 73,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"韦尔奇先生上周回了趟乡下。等他回来的话——\"",
+      "once": false,
+      "speaker": "韦尔奇宅管家",
+      "reward": {
+        "san": 2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 75,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"先生不在家，请改日再来。\"",
+      "once": false,
+      "speaker": "韦尔奇宅佣人"
+    },
+    {
+      "type": "dialog",
+      "tx": 86,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "深色风衣下露出枪柄。他冷漠地看着你。\"无关人士请离开。\"",
+      "once": false,
+      "speaker": "夜不收"
+    },
+    {
+      "type": "dialog",
+      "tx": 88,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "老人沉吟片刻：「年轻人，你的眼神不太对。要不要进来谈谈？」",
+      "once": false,
+      "speaker": "邓恩·史密斯队长",
+      "reward": {
+        "mp": 3,
+        "san": 2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"嘿，你是？……抱歉，我刚下班，脑子还没转过来。\"",
+      "once": false,
+      "speaker": "克莱因·莫雷蒂",
+      "reward": {
+        "san": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 105,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"咖啡两便士。学生半价。\"",
+      "once": false,
+      "speaker": "咖啡馆女老板",
+      "reward": {
+        "hp": 10,
+        "mp": 5
+      },
+      "cost": {
+        "pence": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 107,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"今天的报纸有没有看？东区又出事了。\"",
+      "once": false,
+      "speaker": "咖啡馆常客",
+      "reward": {
+        "san": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 115,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"先生，要做家庭教师吗？私立学院在招人。\"",
+      "once": false,
+      "speaker": "招生小吏"
+    },
+    {
+      "type": "dialog",
+      "tx": 129,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"挂号请到隔壁。轻症收费两金镑。\"",
+      "once": false,
+      "speaker": "北区医院护士",
+      "reward": {
+        "hp": 30
+      },
+      "cost": {
+        "pence": 60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"绅士的茶，红茶配奶油。一杯三便士。\"",
+      "once": false,
+      "speaker": "茶馆侍者",
+      "reward": {
+        "hp": 5,
+        "san": 3
+      },
+      "cost": {
+        "pence": 4
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 150,
+      "ty": 19,
+      "trigger": "interact",
+      "text": "\"出城需要登记。要走北门去莫纳什村吗？\"",
+      "once": false,
+      "speaker": "北门守卫"
+    },
+    {
+      "type": "dialog",
+      "tx": 27,
+      "ty": 26,
+      "trigger": "interact",
+      "text": "\"金梧桐的早晨真好啊。\"",
+      "once": false,
+      "speaker": "北区绅士",
+      "reward": {
+        "san": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 29,
+      "ty": 26,
+      "trigger": "interact",
+      "text": "\"先生，要不要看看新到的丝绸？\"",
+      "once": false,
+      "speaker": "北区淑女"
+    },
+    {
+      "type": "dialog",
+      "tx": 9,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"啊，先生。市长今日不在城里。\"",
+      "once": false,
+      "speaker": "市长夫人"
+    },
+    {
+      "type": "dialog",
+      "tx": 23,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"老廷根家族向来不接受陌生人造访。\"",
+      "once": false,
+      "speaker": "老家族管家"
+    },
+    {
+      "type": "dialog",
+      "tx": 37,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"行长正在会客。请改日。\"",
+      "once": false,
+      "speaker": "银行家秘书"
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"工业巨头先生今晚有歌剧。明早再来。\"",
+      "once": false,
+      "speaker": "工业巨头管家"
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"领事馆 9 点开门。\"",
+      "once": false,
+      "speaker": "领事馆门房"
+    },
+    {
+      "type": "dialog",
+      "tx": 88,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"中央公园周末有弦乐表演。免费。\"",
+      "once": false,
+      "speaker": "公园游人",
+      "reward": {
+        "mp": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"要不要来一场散步？\"",
+      "once": false,
+      "speaker": "公园游人"
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"参议员先生不见客。\"",
+      "once": false,
+      "speaker": "参议员宅管家"
+    },
+    {
+      "type": "dialog",
+      "tx": 124,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"商队这周从普利兹港回来。要订货吗？\"",
+      "once": false,
+      "speaker": "商人",
+      "reward": {
+        "pence": 144
+      },
+      "cost": {
+        "pence": 60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 139,
+      "ty": 45,
+      "trigger": "interact",
+      "text": "\"贵族夫人今晚有舞会。请柬随时缺。\"",
+      "once": false,
+      "speaker": "贵族管家"
+    },
+    {
+      "type": "dialog",
+      "tx": 80,
+      "ty": 50,
+      "trigger": "interact",
+      "text": "\"中央公园的玫瑰开了。\"",
+      "once": false,
+      "speaker": "游人",
+      "reward": {
+        "san": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 50,
+      "trigger": "interact",
+      "text": "\"听说艺术博物馆下周展出一幅维奥莱塔的真迹。\"",
+      "once": false,
+      "speaker": "艺术爱好者"
+    },
+    {
+      "type": "dialog",
+      "tx": 87,
+      "ty": 60,
+      "trigger": "interact",
+      "text": "\"小姐，请别在博物馆前奔跑。\"",
+      "once": false,
+      "speaker": "街头小孩"
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 60,
+      "trigger": "interact",
+      "text": "\"我可以替您订一间套房。每晚二十金镑。\"",
+      "once": false,
+      "speaker": "大酒店门房",
+      "reward": {
+        "hp": 50,
+        "san": 15
+      },
+      "cost": {
+        "pence": 240
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 9,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"今早的茶有点凉。\"",
+      "once": false,
+      "speaker": "贵妇"
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"来一支雪茄？\"",
+      "once": false,
+      "speaker": "商人",
+      "reward": {
+        "hp": -3,
+        "san": 5
+      },
+      "cost": {
+        "pence": 24
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 41,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"先生看着面熟。\"",
+      "once": false,
+      "speaker": "贵妇"
+    },
+    {
+      "type": "dialog",
+      "tx": 57,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"今日真是好天气。\"",
+      "once": false,
+      "speaker": "绅士"
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"金梧桐的雾气总比别处稀薄。\"",
+      "once": false,
+      "speaker": "贵妇"
+    },
+    {
+      "type": "dialog",
+      "tx": 126,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"明天有股票交易，要不要联手？\"",
+      "once": false,
+      "speaker": "商人"
+    },
+    {
+      "type": "dialog",
+      "tx": 142,
+      "ty": 55,
+      "trigger": "interact",
+      "text": "\"贵妇人散步的时间还没到。\"",
+      "once": false,
+      "speaker": "贵妇"
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 71,
+      "trigger": "interact",
+      "text": "\"市政厅的请愿窗口在二楼。\"",
+      "once": false,
+      "speaker": "市政厅守卫"
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 71,
+      "trigger": "interact",
+      "text": "警官扫了你一眼。\"廷根最近不太平，自己注意。\"",
+      "once": false,
+      "speaker": "廷根警员",
+      "reward": {
+        "san": -2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 38,
+      "ty": 71,
+      "trigger": "interact",
+      "text": "\"存款利率每年百分之二。\"",
+      "once": false,
+      "speaker": "银行职员"
+    },
+    {
+      "type": "dialog",
+      "tx": 51,
+      "ty": 71,
+      "trigger": "interact",
+      "text": "\"这封信寄到贝克兰德要五便士。\"",
+      "once": false,
+      "speaker": "邮局职员",
+      "cost": {
+        "pence": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 9,
+      "ty": 81,
+      "trigger": "interact",
+      "text": "\"今晚的票还有三张——前排座。\"",
+      "once": false,
+      "speaker": "剧院售票员",
+      "reward": {
+        "mp": 10,
+        "san": 10
+      },
+      "cost": {
+        "pence": 48
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 81,
+      "trigger": "interact",
+      "text": "\"先生很喜欢歌剧吗？\"",
+      "once": false,
+      "speaker": "剧院常客"
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 81,
+      "trigger": "interact",
+      "text": "\"法庭今天审一宗骗婚案。要旁听吗？\"",
+      "once": false,
+      "speaker": "法庭书记官"
+    },
+    {
+      "type": "dialog",
+      "tx": 41,
+      "ty": 81,
+      "trigger": "interact",
+      "text": "学者把一本厚书塞给你。\"借出三天，押金一金镑。\"",
+      "once": false,
+      "speaker": "图书管理员",
+      "reward": {
+        "mp": 12
+      },
+      "cost": {
+        "pence": 12
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 54,
+      "ty": 81,
+      "trigger": "interact",
+      "text": "\"申报货物请到那边窗口。\"",
+      "once": false,
+      "speaker": "海关职员"
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 92,
+      "trigger": "interact",
+      "text": "\"今日头版：东区夜市离奇盗窃案！\"",
+      "once": false,
+      "speaker": "报童",
+      "reward": {
+        "mp": 3
+      },
+      "cost": {
+        "pence": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 26,
+      "ty": 92,
+      "trigger": "interact",
+      "text": "\"请挂号。常规问诊三金镑，急诊五金镑。\"",
+      "once": false,
+      "speaker": "医院护士",
+      "reward": {
+        "hp": 25
+      },
+      "cost": {
+        "pence": 60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 40,
+      "ty": 92,
+      "trigger": "interact",
+      "text": "\"消防局今早出动了两次。又是工厂着火。\"",
+      "once": false,
+      "speaker": "消防员"
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 67,
+      "trigger": "interact",
+      "text": "\"喂，搭一把手——这箱面粉真重。\"",
+      "once": false,
+      "speaker": "搬运工",
+      "reward": {
+        "hp": -3,
+        "pence": 6
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 75,
+      "ty": 67,
+      "trigger": "interact",
+      "text": "\"洗衣的活做不完。\"",
+      "once": false,
+      "speaker": "东区主妇"
+    },
+    {
+      "type": "dialog",
+      "tx": 85,
+      "ty": 67,
+      "trigger": "interact",
+      "text": "\"叔叔买点麦片不？又便宜又顶饿。\"",
+      "once": false,
+      "speaker": "街头孩童",
+      "reward": {
+        "hp": 8
+      },
+      "cost": {
+        "pence": 2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 95,
+      "ty": 67,
+      "trigger": "interact",
+      "text": "\"老板叫我加班到天亮。\"",
+      "once": false,
+      "speaker": "工厂工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 75,
+      "trigger": "interact",
+      "text": "\"先生，要修鞋吗？\"",
+      "once": false,
+      "speaker": "修鞋匠",
+      "reward": {
+        "hp": 2
+      },
+      "cost": {
+        "pence": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 85,
+      "ty": 75,
+      "trigger": "interact",
+      "text": "\"今晚还要值通宵。\"",
+      "once": false,
+      "speaker": "工厂工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 65,
+      "ty": 83,
+      "trigger": "interact",
+      "text": "\"老师叫我们写大字。我写得真不好。\"",
+      "once": false,
+      "speaker": "小学生",
+      "reward": {
+        "san": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 80,
+      "ty": 83,
+      "trigger": "interact",
+      "text": "\"出门记得带伞。雾里有臭味。\"",
+      "once": false,
+      "speaker": "诊所护士"
+    },
+    {
+      "type": "dialog",
+      "tx": 93,
+      "ty": 83,
+      "trigger": "interact",
+      "text": "\"市集今天卖鳕鱼，新到的。\"",
+      "once": false,
+      "speaker": "鱼贩",
+      "reward": {
+        "hp": 12
+      },
+      "cost": {
+        "pence": 8
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 92,
+      "trigger": "interact",
+      "text": "\"听见铃铛声没？面包车来了。\"",
+      "once": false,
+      "speaker": "街头孩童"
+    },
+    {
+      "type": "dialog",
+      "tx": 95,
+      "ty": 92,
+      "trigger": "interact",
+      "text": "\"借点零钱？我儿子病了。\"",
+      "once": false,
+      "speaker": "主妇",
+      "reward": {
+        "san": 5
+      },
+      "cost": {
+        "pence": 6
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 115,
+      "ty": 72,
+      "trigger": "interact",
+      "text": "\"研究历史的，最忌讳轻信。\"",
+      "once": false,
+      "speaker": "历史学教授",
+      "reward": {
+        "mp": 5,
+        "san": 3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 132,
+      "ty": 72,
+      "trigger": "interact",
+      "text": "\"图书馆有些书，普通人不该借。\"",
+      "once": false,
+      "speaker": "图书管理员"
+    },
+    {
+      "type": "dialog",
+      "tx": 146,
+      "ty": 72,
+      "trigger": "interact",
+      "text": "\"霍伊大学今晚有讲座：第二纪元考古发现。\"",
+      "once": false,
+      "speaker": "霍伊讲师",
+      "reward": {
+        "mp": 6
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 82,
+      "trigger": "interact",
+      "text": "\"今天考试糟透了。\"",
+      "once": false,
+      "speaker": "大学生"
+    },
+    {
+      "type": "dialog",
+      "tx": 122,
+      "ty": 82,
+      "trigger": "interact",
+      "text": "\"借我五便士？我下周还。\"",
+      "once": false,
+      "speaker": "穷学生",
+      "cost": {
+        "pence": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 135,
+      "ty": 82,
+      "trigger": "interact",
+      "text": "\"听说有个新社团叫\"夜莺\"——你听过吗？\"",
+      "once": false,
+      "speaker": "大学生"
+    },
+    {
+      "type": "dialog",
+      "tx": 147,
+      "ty": 82,
+      "trigger": "interact",
+      "text": "\"图书馆的咖啡机又坏了。\"",
+      "once": false,
+      "speaker": "大学生"
+    },
+    {
+      "type": "dialog",
+      "tx": 110,
+      "ty": 93,
+      "trigger": "interact",
+      "text": "\"礼拜堂每周日开放。\"",
+      "once": false,
+      "speaker": "大学神父",
+      "reward": {
+        "san": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 120,
+      "ty": 93,
+      "trigger": "interact",
+      "text": "\"老板，再来一杯！\"",
+      "once": false,
+      "speaker": "醉酒学生",
+      "reward": {
+        "hp": 5,
+        "san": -3
+      },
+      "cost": {
+        "pence": 8
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 122,
+      "ty": 93,
+      "trigger": "interact",
+      "text": "\"明早就要交论文了。\"",
+      "once": false,
+      "speaker": "熬夜学生"
+    },
+    {
+      "type": "dialog",
+      "tx": 132,
+      "ty": 93,
+      "trigger": "interact",
+      "text": "\"植物园里有第三纪元留下的奇花。要看吗？\"",
+      "once": false,
+      "speaker": "植物学家",
+      "reward": {
+        "mp": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 73,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "本森抬起头，眼眶有些红。\"克莱因，是你吗？\"",
+      "once": false,
+      "speaker": "本森·莫雷蒂",
+      "reward": {
+        "san": 10,
+        "hp": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 74,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "梅丽莎抬头一笑：「哥哥说你今天会回来。我已经把汤热好了。」",
+      "once": false,
+      "speaker": "梅丽莎·莫雷蒂",
+      "reward": {
+        "san": 12,
+        "hp": 8
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"叔叔，给点零钱呗？\"",
+      "once": false,
+      "speaker": "街头孩子",
+      "reward": {
+        "san": 3
+      },
+      "cost": {
+        "pence": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 32,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "猛然间，你感觉裤袋一松——回头看时，那人已经消失了。",
+      "once": false,
+      "speaker": "???",
+      "reward": {
+        "pence": -6,
+        "san": -2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 45,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"老板，再要一壶劣酒。\"",
+      "once": false,
+      "speaker": "工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 58,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"大爷我饿——\"",
+      "once": false,
+      "speaker": "小乞丐",
+      "reward": {
+        "san": 5
+      },
+      "cost": {
+        "pence": 1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"先生面相不错，要不要让我看看口袋的分量？\"",
+      "once": false,
+      "speaker": "可疑男人",
+      "reward": {
+        "pence": -3,
+        "san": -3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 102,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"今天不收典当。\"",
+      "once": false,
+      "speaker": "当铺伙计"
+    },
+    {
+      "type": "dialog",
+      "tx": 115,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"杂货齐全。要不要试试腌鱼？\"",
+      "once": false,
+      "speaker": "杂货老板",
+      "reward": {
+        "hp": 8
+      },
+      "cost": {
+        "pence": 6
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 128,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "男人贴近，低声说：\"想要点……不一样的，跟我来？\"",
+      "once": false,
+      "speaker": "黑市掮客",
+      "reward": {
+        "mp": 5,
+        "san": -8,
+        "pence": -60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 105,
+      "trigger": "interact",
+      "text": "\"快走开，这里不欢迎你。\"",
+      "once": false,
+      "speaker": "黑市守卫"
+    },
+    {
+      "type": "dialog",
+      "tx": 20,
+      "ty": 115,
+      "trigger": "interact",
+      "text": "\"再加一把劲，今天能多挣两便士。\"",
+      "once": false,
+      "speaker": "苦力"
+    },
+    {
+      "type": "dialog",
+      "tx": 50,
+      "ty": 115,
+      "trigger": "interact",
+      "text": "\"棺材现做现卖，六金镑一副。\"",
+      "once": false,
+      "speaker": "棺材匠",
+      "reward": {
+        "san": -10
+      },
+      "cost": {
+        "pence": 72
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 90,
+      "ty": 115,
+      "trigger": "interact",
+      "text": "可疑男人转身就跑。",
+      "once": false,
+      "speaker": "???",
+      "reward": {
+        "pence": -1
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 120,
+      "ty": 115,
+      "trigger": "interact",
+      "text": "\"码头那边今天结工钱。\"",
+      "once": false,
+      "speaker": "搬运工"
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 115,
+      "trigger": "interact",
+      "text": "\"叔叔买根糖糕？\"",
+      "once": false,
+      "speaker": "小贩",
+      "reward": {
+        "hp": 6
+      },
+      "cost": {
+        "pence": 2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 14,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"装煤的活儿。一天三金镑。\"",
+      "once": false,
+      "speaker": "车站搬运工",
+      "reward": {
+        "hp": -8,
+        "pence": 12
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 8,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"开往贝克兰德的车票，二等四金镑。\"",
+      "once": false,
+      "speaker": "售票员",
+      "cost": {
+        "pence": 48
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"先生看着面生，是从乡下来？\"",
+      "once": false,
+      "speaker": "车站旅客"
+    },
+    {
+      "type": "dialog",
+      "tx": 34,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"纺织厂招女工，一天工钱十二便士。\"",
+      "once": false,
+      "speaker": "工厂监工"
+    },
+    {
+      "type": "dialog",
+      "tx": 48,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"钢水溅到衣服上，一辈子都洗不掉。\"",
+      "once": false,
+      "speaker": "钢铁工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 62,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"化学厂出过事，没人愿意提。\"",
+      "once": false,
+      "speaker": "化学工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 76,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"你有手有脚，怎么不去码头干活？\"",
+      "once": false,
+      "speaker": "工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 88,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"工会今晚开会，能来吗？\"",
+      "once": false,
+      "speaker": "工会代表"
+    },
+    {
+      "type": "dialog",
+      "tx": 99,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"今天加班加薪三倍。\"",
+      "once": false,
+      "speaker": "工头"
+    },
+    {
+      "type": "dialog",
+      "tx": 112,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"机械厂在试新蒸汽机。\"",
+      "once": false,
+      "speaker": "工程师"
+    },
+    {
+      "type": "dialog",
+      "tx": 126,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"机械厂噪音大，习惯了就好。\"",
+      "once": false,
+      "speaker": "工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 140,
+      "ty": 124,
+      "trigger": "interact",
+      "text": "\"租房了，每月一金镑。\"",
+      "once": false,
+      "speaker": "房东",
+      "reward": {
+        "hp": 20,
+        "san": 5
+      },
+      "cost": {
+        "pence": 60
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 12,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "老渔夫递来一根烟。\"今早的鱼能卖个好价。\"",
+      "once": false,
+      "speaker": "老渔夫",
+      "reward": {
+        "san": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 32,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"船刚靠岸，要不要帮忙卸货？两金镑。\"",
+      "once": false,
+      "speaker": "码头工头",
+      "reward": {
+        "hp": -5,
+        "pence": 12
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 52,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"出海要看天意。今晚月亮挺亮。\"",
+      "once": false,
+      "speaker": "渔夫"
+    },
+    {
+      "type": "dialog",
+      "tx": 72,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"鳕鱼三便士一磅。要吗？\"",
+      "once": false,
+      "speaker": "鱼贩",
+      "reward": {
+        "hp": 8
+      },
+      "cost": {
+        "pence": 4
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 74,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"虾子刚捞上来，还活的。\"",
+      "once": false,
+      "speaker": "虾贩",
+      "reward": {
+        "hp": 12
+      },
+      "cost": {
+        "pence": 8
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 102,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"昨晚听见海里有奇怪的声音。\"",
+      "once": false,
+      "speaker": "老渔夫",
+      "reward": {
+        "san": -5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 122,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"贵族包船周末就到。\"",
+      "once": false,
+      "speaker": "工头"
+    },
+    {
+      "type": "dialog",
+      "tx": 145,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"灯塔的光今晚要值班点亮。\"",
+      "once": false,
+      "speaker": "灯塔学徒"
+    },
+    {
+      "type": "dialog",
+      "tx": 154,
+      "ty": 136,
+      "trigger": "interact",
+      "text": "\"我守这座灯塔三十二年了。海上的事，我多少知道一些。\"",
+      "once": false,
+      "speaker": "灯塔守卫",
+      "reward": {
+        "mp": 10,
+        "san": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 10,
+      "ty": 138,
+      "trigger": "interact",
+      "text": "\"叔叔，往哪走？\"",
+      "once": false,
+      "speaker": "码头小孩"
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 138,
+      "trigger": "interact",
+      "text": "\"船舱漏了，要修。\"",
+      "once": false,
+      "speaker": "码头工人"
+    },
+    {
+      "type": "dialog",
+      "tx": 80,
+      "ty": 138,
+      "trigger": "interact",
+      "text": "\"今天捕了一筐七鳃鳗。\"",
+      "once": false,
+      "speaker": "渔夫"
+    },
+    {
+      "type": "dialog",
+      "tx": 115,
+      "ty": 138,
+      "trigger": "interact",
+      "text": "\"夜里的雾有时是白的，有时是青的。青的雾最不要碰。\"",
+      "once": false,
+      "speaker": "老工人",
+      "reward": {
+        "san": -3
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 17,
+      "trigger": "interact",
+      "text": "走进圣赛琳娜大教堂，一缕月光似的清辉从彩窗洒下。",
+      "once": false,
+      "reward": {
+        "san": 20,
+        "mp": 5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 25,
+      "ty": 12,
+      "trigger": "interact",
+      "text": "走进墓园。冷意从脚底升起。",
+      "once": false,
+      "reward": {
+        "san": -5
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 39,
+      "ty": 12,
+      "trigger": "interact",
+      "text": "抚摸冰冷的雕像底座，你听到极远处似乎有钟声回应。",
+      "once": false,
+      "reward": {
+        "mp": 3,
+        "san": -2
+      }
+    },
+    {
+      "type": "dialog",
+      "tx": 155,
+      "ty": 134,
+      "trigger": "interact",
+      "text": "你绕灯塔一圈，海风把脸吹得生疼，但脑子格外清醒。",
+      "once": false,
+      "reward": {
+        "hp": 5,
+        "mp": 5,
+        "san": 3
+      }
+    },
+    {
+      "type": "shop",
+      "tx": 12,
+      "ty": 17,
+      "trigger": "interact",
+      "title": "永夜教会 · 修士",
+      "items": [
+        {
+          "id": "recipe_seer_9"
+        },
+        {
+          "id": "recipe_clown_9"
+        },
+        {
+          "id": "mat_moon_wax",
+          "stock": 12
+        },
+        {
+          "id": "mat_silver_powder",
+          "stock": 8
+        },
+        {
+          "id": "misc_pray_charm",
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "type": "shop",
+      "tx": 52,
+      "ty": 17,
+      "trigger": "interact",
+      "title": "风暴教会 · 牧师",
+      "items": [
+        {
+          "id": "recipe_sailor_9"
+        },
+        {
+          "id": "recipe_warrior_9"
+        },
+        {
+          "id": "mat_storm_grass",
+          "stock": 10
+        },
+        {
+          "id": "mat_salty_tide_salt",
+          "stock": 20
+        },
+        {
+          "id": "weapon_blessed_blade",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "type": "shop",
+      "tx": 130,
+      "ty": 75,
+      "trigger": "interact",
+      "title": "知识教会 · 守典人",
+      "items": [
+        {
+          "id": "recipe_apprentice_9"
+        },
+        {
+          "id": "mat_ancient_paper",
+          "stock": 14
+        },
+        {
+          "id": "mat_ink_powder",
+          "stock": 16
+        },
+        {
+          "id": "mat_moonstone",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "tx": 130,
+      "ty": 75,
+      "trigger": "step",
+      "text": "【知识与智慧之神教会 · 守典阁】霍伊大学西侧的小教堂，外表朴素，藏书惊人。",
+      "once": false
+    },
+    {
+      "type": "shop",
+      "tx": 55,
+      "ty": 45,
+      "trigger": "interact",
+      "title": "太阳教会 · 司光者",
+      "items": [
+        {
+          "id": "recipe_sun_9"
+        },
+        {
+          "id": "mat_holy_oil",
+          "stock": 5
+        },
+        {
+          "id": "mat_amber_powder",
+          "stock": 10
+        },
+        {
+          "id": "mat_sunflower_heart",
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "tx": 55,
+      "ty": 45,
+      "trigger": "step",
+      "text": "【永恒燃烧的太阳教会 · 金梧桐礼拜堂】穹顶贴金，午后阳光从顶窗直射祭坛。",
+      "once": false
+    },
+    {
+      "type": "shop",
+      "tx": 105,
+      "ty": 17,
+      "trigger": "interact",
+      "title": "北区杂货店 · 老板娘",
+      "items": [
+        {
+          "id": "misc_bread",
+          "stock": 30
+        },
+        {
+          "id": "misc_coffee",
+          "stock": 30
+        },
+        {
+          "id": "misc_newspaper",
+          "stock": 10
+        },
+        {
+          "id": "mat_silver_powder",
+          "stock": 6
+        },
+        {
+          "id": "mat_thunder_copper",
+          "stock": 12
+        },
+        {
+          "id": "weapon_dagger",
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "type": "shop",
+      "tx": 37,
+      "ty": 39,
+      "trigger": "interact",
+      "title": "金梧桐珠宝商",
+      "items": [
+        {
+          "id": "mat_gold_powder",
+          "stock": 6
+        },
+        {
+          "id": "mat_amber_powder",
+          "stock": 6
+        },
+        {
+          "id": "weapon_walking_stick",
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "type": "shop",
+      "tx": 78,
+      "ty": 100,
+      "trigger": "interact",
+      "title": "下街黑市 · 老麦肯",
+      "items": [
+        {
+          "id": "mat_seer_finger",
+          "stock": 3
+        },
+        {
+          "id": "mat_butterfly_dust",
+          "stock": 5
+        },
+        {
+          "id": "mat_seaking_blood",
+          "stock": 4
+        },
+        {
+          "id": "mat_holy_oil",
+          "stock": 2
+        },
+        {
+          "id": "weapon_revolver",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "tx": 78,
+      "ty": 100,
+      "trigger": "step",
+      "text": "【下街 · 老麦肯黑市】门口挂着\"修鞋\"招牌，进门以后就是另一番天地。",
+      "once": false
+    },
+    {
+      "type": "shop",
+      "tx": 30,
+      "ty": 120,
+      "trigger": "interact",
+      "title": "南区铁匠铺",
+      "items": [
+        {
+          "id": "mat_steel_blood",
+          "stock": 4
+        },
+        {
+          "id": "mat_thunder_copper",
+          "stock": 12
+        },
+        {
+          "id": "weapon_dagger",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "type": "shop",
+      "tx": 100,
+      "ty": 137,
+      "trigger": "interact",
+      "title": "码头老渔工",
+      "items": [
+        {
+          "id": "mat_seaking_blood",
+          "stock": 3
+        },
+        {
+          "id": "mat_salty_tide_salt",
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "type": "dialog",
+      "tx": 96,
+      "ty": 17,
+      "trigger": "step",
+      "text": "【戴利大街 · 你的公寓】二楼单间。租来的，钥匙在你口袋里。",
+      "once": false
+    },
+    {
+      "type": "sleep",
+      "tx": 95,
+      "ty": 17,
+      "trigger": "interact"
+    },
+    {
+      "type": "brew",
+      "tx": 97,
+      "ty": 17,
+      "trigger": "interact"
+    },
+    {
+      "type": "dialog",
+      "tx": 3,
+      "ty": 4,
+      "trigger": "step",
+      "text": "【北门望楼】值班的卫兵向你点头。门外是廷根森林——夜里有非寻常事物出没。",
+      "once": false
+    },
+    {
+      "type": "transition",
+      "tx": 3,
+      "ty": 4,
+      "trigger": "interact",
+      "target": {
+        "map": "wilderness",
+        "exit": "south_gate"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "name": "自家 · 戴利大街公寓",
+      "sub": "YOUR APARTMENT",
+      "x": 94,
+      "y": 16,
+      "w": 5,
+      "h": 3,
+      "enter": {
+        "hp": 2,
+        "san": 3
+      },
+      "banner": true
+    },
+    {
+      "name": "北区 · 红月亮街",
+      "sub": "NORTH DISTRICT",
+      "x": 1,
+      "y": 1,
+      "w": 158,
+      "h": 31,
+      "enter": {
+        "san": 5
+      }
+    },
+    {
+      "name": "金梧桐区",
+      "sub": "GOLDEN PHOENIX DISTRICT",
+      "x": 1,
+      "y": 32,
+      "w": 158,
+      "h": 25,
+      "enter": {
+        "mp": 5
+      }
+    },
+    {
+      "name": "西区 · 政务中心",
+      "sub": "CIVIC / WEST DISTRICT",
+      "x": 1,
+      "y": 58,
+      "w": 58,
+      "h": 36,
+      "enter": {
+        "hp": 5
+      }
+    },
+    {
+      "name": "东区 · 平民住宅",
+      "sub": "EAST DISTRICT",
+      "x": 59,
+      "y": 58,
+      "w": 46,
+      "h": 36,
+      "tick": {
+        "hp": -1
+      }
+    },
+    {
+      "name": "大学区",
+      "sub": "UNIVERSITY QUARTER",
+      "x": 105,
+      "y": 58,
+      "w": 54,
+      "h": 36,
+      "enter": {
+        "mp": 10,
+        "sanMax": 5
+      }
+    },
+    {
+      "name": "下街",
+      "sub": "BACKSTREETS",
+      "x": 1,
+      "y": 96,
+      "w": 158,
+      "h": 19,
+      "enter": {
+        "pence": -3
+      },
+      "tick": {
+        "san": -1
+      }
+    },
+    {
+      "name": "南区 · 工业区",
+      "sub": "SOUTH / INDUSTRIAL",
+      "x": 1,
+      "y": 115,
+      "w": 158,
+      "h": 13,
+      "tick": {
+        "hp": -1
+      }
+    },
+    {
+      "name": "塔索克河",
+      "sub": "TUSSOCK RIVER",
+      "x": 1,
+      "y": 128,
+      "w": 158,
+      "h": 7,
+      "enter": {
+        "mp": 5
+      }
+    },
+    {
+      "name": "码头区",
+      "sub": "HARBOUR DISTRICT",
+      "x": 1,
+      "y": 135,
+      "w": 158,
+      "h": 5,
+      "enter": {
+        "pence": 6
+      }
+    }
+  ],
+  "pois": [
+    {
+      "kind": "home",
+      "name": "你的公寓 (戴利大街)",
+      "tx": 96,
+      "ty": 17
+    },
+    {
+      "kind": "church",
+      "name": "永夜教会 · 圣赛琳娜大教堂",
+      "tx": 11,
+      "ty": 17
+    },
+    {
+      "kind": "church",
+      "name": "风暴教会 · 河与海教堂",
+      "tx": 51,
+      "ty": 17
+    },
+    {
+      "kind": "church",
+      "name": "太阳教会 · 金梧桐礼拜堂",
+      "tx": 55,
+      "ty": 45
+    },
+    {
+      "kind": "church",
+      "name": "知识教会 · 守典阁",
+      "tx": 130,
+      "ty": 75
+    },
+    {
+      "kind": "shop",
+      "name": "北区杂货店",
+      "tx": 105,
+      "ty": 17
+    },
+    {
+      "kind": "shop",
+      "name": "金梧桐珠宝商",
+      "tx": 37,
+      "ty": 39
+    },
+    {
+      "kind": "shop",
+      "name": "南区铁匠铺",
+      "tx": 30,
+      "ty": 120
+    },
+    {
+      "kind": "shop",
+      "name": "码头老渔工",
+      "tx": 100,
+      "ty": 137
+    },
+    {
+      "kind": "market",
+      "name": "下街黑市 · 老麦肯",
+      "tx": 78,
+      "ty": 100
+    },
+    {
+      "kind": "exit",
+      "name": "北门 → 廷根郊野",
+      "tx": 3,
+      "ty": 4
+    }
+  ],
+  "exits": {
+    "north_gate": {
+      "tx": 3,
+      "ty": 5
+    },
+    "home": {
+      "tx": 96,
+      "ty": 18
+    },
+    "cathedral": {
+      "tx": 12,
+      "ty": 18
+    }
+  }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel Game — 廷根</title>
+  <style>
+    html, body {
+      margin: 0; padding: 0;
+      height: 100%;
+      background: #0a0a0a;
+      overflow: hidden;
+      font-family: monospace;
+      color: #ddd;
+    }
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+    }
+    canvas {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      outline: 2px solid #444;
+      box-shadow: 0 0 0 4px #1a1a1a, 0 8px 32px rgba(0,0,0,0.6);
+      background: #000;
+    }
+    /* Hotkey bar — always visible under the canvas. */
+    #hotkeys {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 14px;
+      justify-content: center;
+      max-width: 96vw;
+      font-size: 12px;
+      color: #bbb;
+      letter-spacing: 0.2px;
+    }
+    #hotkeys b { color: #ffd86b; font-weight: 600; }
+    /* Boot/error log — hidden by default, shown only on error. */
+    #log {
+      display: none;
+      position: fixed;
+      top: 8px; left: 8px;
+      max-width: 60ch;
+      max-height: 50vh;
+      overflow: auto;
+      margin: 0;
+      padding: 8px 10px;
+      background: #000a;
+      color: #f55;
+      border: 1px solid #a00;
+      font: 12px/1.4 monospace;
+      white-space: pre-wrap;
+      pointer-events: none;
+      z-index: 1000;
+    }
+    #log.error { display: block; }
+  </style>
+</head>
+<body>
+  <pre id="log"></pre>
+  <canvas id="screen"></canvas>
+  <div id="hotkeys">
+    <span><b>WASD / 方向键</b> 移动</span>
+    <span><b>Z</b> 互动 / 对话</span>
+    <span><b>Q</b> 任务日志</span>
+    <span><b>I</b> 物品袋</span>
+    <span><b>B</b> 商店切换购买/出售</span>
+    <span><b>1-9</b> 数字选项</span>
+    <span><b>Esc</b> 关闭</span>
+  </div>
+  <script>
+    // Error-only log — only mounts visibly when something throws.
+    const logEl = document.getElementById('log');
+    window.__log = (msg) => {
+      // Append silently; only become visible if an error toggles .error.
+      logEl.textContent += (logEl.textContent ? '\n' : '') + msg;
+    };
+    window.addEventListener('error', (e) => {
+      logEl.classList.add('error');
+      const where = e.filename ? `${e.filename}:${e.lineno}:${e.colno}` : '?';
+      window.__log(`[error] ${e.message} @ ${where}`);
+    });
+    window.addEventListener('unhandledrejection', (e) => {
+      logEl.classList.add('error');
+      window.__log(`[reject] ${e.reason && (e.reason.stack || e.reason.message || e.reason)}`);
+    });
+  </script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

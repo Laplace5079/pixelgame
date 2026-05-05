@@ -1,0 +1,172 @@
+{
+  "name": "victorian_demo",
+  "tileSize": 8,
+  "width": 60,
+  "height": 34,
+  "tiles": {
+    "1": "tree_nw",
+    "2": "tree_ne",
+    "3": "tree_sw",
+    "4": "tree_se",
+    ".": "grass",
+    "#": "stone",
+    "~": "water",
+    ":": "dirt",
+    "c": "cobblestone",
+    "b": "brick",
+    "f": "iron_fence",
+    "p": "wood_plank",
+    "r": "roof_red",
+    "o": "bush",
+    "L": "lamppost_top",
+    "l": "lamppost_bot"
+  },
+  "solid": [
+    "stone",
+    "water",
+    "brick",
+    "iron_fence",
+    "roof_red",
+    "tree_sw",
+    "tree_se",
+    "lamppost_bot"
+  ],
+  "rows": [
+    "############################################################",
+    "#..........................................................#",
+    "#..rrrrrrrr....rrrrrrrrrr...rrrrrrrrr...rrrrrrrrrrr........#",
+    "#..bbbbbbbb....bbbbbbbbbb...bbbbbbbbb...bbbbbbbbbbb........#",
+    "#..bppppppb....bppppppppb...bpppppppb...bpppppppppb........#",
+    "#..bppppppb....bppppppppb...bpppppppb...bpppppppppb........#",
+    "#..bppppppb....bppppppppb...bpppppppb...bpppppppppb........#",
+    "#..bbbbpbbb....bbbbbpbbbb...bbbbpbbbb...bbbbbpbbbbb........#",
+    "#....L........L........L........L........L........L........#",
+    "#....l........l........l........l........l........l........#",
+    "#cccccccccccccccccccccccccccccccccccccccccccccccccccccccccc#",
+    "#cccccccccccccccccccccccccccccccccccccccccccccccccccccccccc#",
+    "#cccccccccccccccccccccccccccccccccccccccccccccccccccccccccc#",
+    "#....L........L........L........L........L........L........#",
+    "#....l........l........l........l..o....ol........l........#",
+    "#...........................o................oo............#",
+    "#............................................rrrrrrrr......#",
+    "#..ffffffffffffffffffffff...12...............bbbbbbbb......#",
+    "#..f....................f...34...............bppppppb......#",
+    "#..f.12..............12.f....................bppppppb......#",
+    "#..f.34..............34.f....................bppppppb......#",
+    "#..f.....o.......o......f....................bbbbpbbb......#",
+    "#..f.......~~~~~~.......f..................................#",
+    "#..f.......~~~~~~.......f..................................#",
+    "#..f.......~~~~~~.......f..................................#",
+    "#..f.......~~~~~~.......f..................................#",
+    "#..f.....o.......o......f.............12...................#",
+    "#..f.12..............12.f.............34..............12...#",
+    "#..f.34..............34.f.........................o...34...#",
+    "#..f....................f..................................#",
+    "#..fffffffffff..fffffffff..................................#",
+    "#..........................................................#",
+    "#.........o..............o..............o..................#",
+    "############################################################"
+  ],
+  "spawn": {
+    "tx": 30,
+    "ty": 11
+  },
+  "decorations": [
+    {
+      "sprite": "gentleman",
+      "tx": 8,
+      "ty": 11
+    },
+    {
+      "sprite": "lady",
+      "tx": 20,
+      "ty": 11
+    },
+    {
+      "sprite": "bobby",
+      "tx": 35,
+      "ty": 11
+    },
+    {
+      "sprite": "urchin",
+      "tx": 50,
+      "ty": 11
+    },
+    {
+      "sprite": "gentleman",
+      "tx": 14,
+      "ty": 25
+    },
+    {
+      "sprite": "lady",
+      "tx": 17,
+      "ty": 25
+    }
+  ],
+  "events": [
+    {
+      "type": "dialog",
+      "tx": 7,
+      "ty": 5,
+      "trigger": "step",
+      "text": "Inside the bookshop, the air smells of pipe smoke and old leather.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 19,
+      "ty": 5,
+      "trigger": "step",
+      "text": "The tavern is quiet at this hour. A clock ticks loudly.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 32,
+      "ty": 5,
+      "trigger": "step",
+      "text": "The tailor measures a coat for a gentleman.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 45,
+      "ty": 5,
+      "trigger": "step",
+      "text": "Letters and parcels are stacked on every counter.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 5,
+      "ty": 8,
+      "trigger": "step",
+      "text": "The gas lamp casts a warm circle of light on the cobblestones.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 14,
+      "ty": 17,
+      "trigger": "step",
+      "text": "Wrought-iron gate creaks open into the park.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 11,
+      "ty": 22,
+      "trigger": "step",
+      "text": "The pond ripples gently in the afternoon breeze.",
+      "once": false
+    },
+    {
+      "type": "dialog",
+      "tx": 50,
+      "ty": 11,
+      "trigger": "step",
+      "text": "An urchin tugs at your sleeve. \"Spare a copper, guv'nor?\"",
+      "once": false
+    }
+  ]
+}
